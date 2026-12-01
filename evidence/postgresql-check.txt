@@ -1,0 +1,13 @@
+Command: python run_proof.py -s tests/test_learning_api.py tests/test_migration.py
+Python 3.12.16 | Darwin arm64 | postgres (PostgreSQL) 16.2
+Test command: python -m pytest -q -p no:cacheprovider -s tests/test_learning_api.py tests/test_migration.py
+.可见记录 甲待课=2 甲历史=4 甲申请=2
+.150 分钟会籍汇总 = {'completed_count': 2, 'total_hours': 2.5, 'quota': 6, 'remaining': 4}
+.visitor HTTP 200，学习键 = ['upcoming']，本人申请 = 1
+.guest HTTP 200，学习键 = ['upcoming']，本人申请 = 1
+.limit=1 翻到 4 条不重复历史，首两条签到时间 = 2026-11-30T08:00:00Z
+.No new upgrade operations detected.
+No new upgrade operations detected.
+PostgreSQL 回读 4 张表、部分历史索引、空签到时间，降级再升均成功
+.
+7 passed in 0.44s

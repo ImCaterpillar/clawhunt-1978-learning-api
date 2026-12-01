@@ -1,0 +1,9 @@
+Command: python run_proof.py -s tests/test_wire_contract.py
+Python 3.12.16 | Darwin arm64 | postgres (PostgreSQL) 16.2
+Test command: python -m pytest -q -p no:cacheprovider -s tests/test_wire_contract.py
+Uvicorn /openapi.json：2 个 GET、Bearer、6 组响应字段及 limit 1–20 已核对
+.待课：同活动只出现一次并保留录取状态，恰好开课、候补、软删和他人均剔除
+.分页 [13, 13, 1] 共 27 条，包含 3 条无签到时间；独立汇总 246 分钟 = 4.1 小时
+.无会话两个 GET 都为 401，普通会员无权益键，访客只见本人待课和申请
+.
+4 passed in 0.86s
